@@ -1,3 +1,9 @@
+## 81. 修改WSL中的API配置
+```
+nano /home/xinxinli/.codex/config.toml
+base_url=""
+experimental_bearer_token=""
+```
 ## 80. 统计正负样本数量
 需要按train/序列名_neg/labels才可以：
 ```
