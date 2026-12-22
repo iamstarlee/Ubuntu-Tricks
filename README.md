@@ -1,3 +1,14 @@
+## 82. 查看多个文件夹大小
+```
+du -shc /data/Data/{folder1, folder2, folder3}
+```
+|参数|英文|含义
+|--|--|--|
+|du|Disk Usage|统计磁盘空间
+|-s|Summarize|只显示每个指定目录的总大小，不逐个显示子目录
+|-h|Human-readable|自动以 K、M、G、T 等易读单位显示大小
+|-c|Grand Total|在最后一行显示所有指定目录的合计大小
+
 ## 81. 修改WSL中的API配置
 ```
 nano /home/xinxinli/.codex/config.toml
